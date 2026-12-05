@@ -2,22 +2,35 @@
 <html lang="zh-TW">
 <head>
   <meta charset="UTF-8" />
-  <title>自動更新資料儀表板</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>QUANT TERMINAL // 模組化股票分析面板</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=JetBrains+Mono:wght@400;600&family=Noto+Sans+TC:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./assets/terminal.css" />
 </head>
 <body>
-  <h1>最新匯率資料</h1>
-  <p>最後更新時間：<span id="updated-at">載入中...</span></p>
-  <pre id="content"></pre>
+  <header class="topbar">
+    <div class="brand">
+      <span class="status-dot"></span>
+      <span>QUANT.TERMINAL</span>
+      <span id="updated-at" class="meta-time">SYNCING...</span>
+    </div>
+    <div class="controls">
+      <select id="symbol-select"></select>
+      <button id="btn-pdf" class="btn-primary">匯出 PDF</button>
+      <button id="btn-pptx">匯出 PPTX</button>
+      <button id="btn-docx">匯出 Word</button>
+    </div>
+  </header>
 
-  <script>
-    async function loadData() {
-      const res = await fetch(`./data/latest.json?t=${Date.now()}`);
-      const data = await res.json();
+  <main class="workspace">
+    <aside class="param-sidebar">
+      <h2 class="sidebar-title">Unified Parameter Console</h2>
+      <div id="param-deck"></div>
+    </aside>
+    <section id="panel-grid" class="panel-grid"></section>
+  </main>
 
-      document.getElementById("updated-at").textContent = data.updated_at;
-      document.getElementById("content").textContent = JSON.stringify(data, null, 2);
-    }
-    loadData();
-  </script>
+  <script type="module" src="./src/main.js"></script>
 </body>
 </html>
