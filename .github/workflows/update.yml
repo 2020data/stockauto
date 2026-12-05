@@ -1,0 +1,39 @@
+name: Auto Update Data
+
+on:
+  schedule:
+    # 每天 UTC 07:00（台灣時間 15:00）自動執行
+    - cron: '0 7 * * *'
+  workflow_dispatch: # 允許在 GitHub 網頁手動按按鈕測試執行
+
+permissions:
+  contents: write # 關鍵：允許 Action 將更新後的 JSON 寫回 Repo
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Run Python script
+        run: python scripts/update_data.py
+
+      - name: Commit and push if changed
+        run: |
+          git config --local user.name "github-actions[bot]"
+          git config --local user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/latest.json
+          # 只有在資料真的有變動時才 commit，避免空提交報錯
+          git diff --staged --quiet || (git commit -m "chore: auto update data" && git push)
