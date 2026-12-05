@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8" />
+  <title>自動更新資料儀表板</title>
+</head>
+<body>
+  <h1>最新匯率資料</h1>
+  <p>最後更新時間：<span id="updated-at">載入中...</span></p>
+  <pre id="content"></pre>
+
+  <script>
+    async function loadData() {
+      const res = await fetch(`./data/latest.json?t=${Date.now()}`);
+      const data = await res.json();
+
+      document.getElementById("updated-at").textContent = data.updated_at;
+      document.getElementById("content").textContent = JSON.stringify(data, null, 2);
+    }
+    loadData();
+  </script>
+</body>
+</html>
