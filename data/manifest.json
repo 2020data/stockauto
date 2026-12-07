@@ -1,0 +1,33 @@
+{
+  "updatedAt": "2026-12-08 04:57:16 CST",
+  "symbols": [
+    {
+      "symbol": "0050.TW",
+      "name": "元大台灣50",
+      "file": "data/0050.TW.json",
+      "lastDate": "2026-12-07",
+      "lastClose": 91.65
+    },
+    {
+      "symbol": "2330.TW",
+      "name": "台積電",
+      "file": "data/2330.TW.json",
+      "lastDate": "2026-12-04",
+      "lastClose": 2260.0
+    },
+    {
+      "symbol": "00631L.TW",
+      "name": "元大台灣50正2",
+      "file": "data/00631L.TW.json",
+      "lastDate": "2026-12-07",
+      "lastClose": 24.7
+    },
+    {
+      "symbol": "^TWII",
+      "name": "台灣加權指數",
+      "file": "data/IDX_TWII.json",
+      "lastDate": "2026-12-04",
+      "lastClose": 40963.46
+    }
+  ]
+}
