@@ -6,10 +6,21 @@ import yfinance as yf
 
 # 可自由增減追蹤標的
 SYMBOLS = [
-    {"symbol": "0050.TW", "name": "元大台灣50"},
-    {"symbol": "2330.TW", "name": "台積電"},
+    # 原有指數與 ETF / 權值股
+    {"symbol": "0050.TW",   "name": "元大台灣50"},
     {"symbol": "00631L.TW", "name": "元大台灣50正2"},
-    {"symbol": "^TWII", "name": "台灣加權指數"},
+    {"symbol": "^TWII",     "name": "台灣加權指數"},
+    {"symbol": "2330.TW",   "name": "台積電"},
+
+    # 新增電子與傳產
+    {"symbol": "8299.TWO",  "name": "群聯"},
+    {"symbol": "2317.TW",   "name": "鴻海"},
+    {"symbol": "1216.TW",   "name": "統一"},
+
+    # 新增金控
+    {"symbol": "2891.TW",   "name": "中信金"},
+    {"symbol": "2881.TW",   "name": "富邦金"},
+    {"symbol": "2882.TW",   "name": "國泰金"},
 ]
 PERIOD = "2y"
 
