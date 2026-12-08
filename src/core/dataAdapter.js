@@ -6,7 +6,18 @@ export async function loadManifest() {
   } catch {
     return {
       updatedAt: "DEMO MODE (尚未執行 GitHub Action)",
-      symbols: [{ symbol: "0050.TW", name: "元大台灣50 (模擬)", file: null }],
+      symbols: [
+        { symbol: "0050.TW",   name: "元大台灣50 (模擬)",     file: null },
+        { symbol: "00631L.TW", name: "元大台灣50正2 (模擬)",  file: null },
+        { symbol: "^TWII",     name: "台灣加權指數 (模擬)",   file: null },
+        { symbol: "2330.TW",   name: "台積電 (模擬)",         file: null },
+        { symbol: "8299.TWO",  name: "群聯 (模擬)",           file: null },
+        { symbol: "2317.TW",   name: "鴻海 (模擬)",           file: null },
+        { symbol: "1216.TW",   name: "統一 (模擬)",           file: null },
+        { symbol: "2891.TW",   name: "中信金 (模擬)",         file: null },
+        { symbol: "2881.TW",   name: "富邦金 (模擬)",         file: null },
+        { symbol: "2882.TW",   name: "國泰金 (模擬)",         file: null },
+      ],
     };
   }
 }
