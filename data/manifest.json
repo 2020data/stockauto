@@ -1,75 +1,75 @@
 {
-  "updatedAt": "2026-12-11 08:31:11 CST",
+  "updatedAt": "2026-12-12 08:44:14 CST",
   "symbols": [
     {
       "symbol": "0050.TW",
       "name": "元大台灣50",
       "file": "data/0050.TW.json",
-      "lastDate": "2026-12-09",
-      "lastClose": 90.45
+      "lastDate": "2026-12-10",
+      "lastClose": 91.1
     },
     {
       "symbol": "00631L.TW",
       "name": "元大台灣50正2",
       "file": "data/00631L.TW.json",
-      "lastDate": "2026-12-09",
-      "lastClose": 24.15
+      "lastDate": "2026-12-10",
+      "lastClose": 24.57
     },
     {
       "symbol": "^TWII",
       "name": "台灣加權指數",
       "file": "data/IDX_TWII.json",
-      "lastDate": "2026-12-09",
-      "lastClose": 38633.29
+      "lastDate": "2026-12-10",
+      "lastClose": 38880.12
     },
     {
       "symbol": "2330.TW",
       "name": "台積電",
       "file": "data/2330.TW.json",
-      "lastDate": "2026-12-10",
-      "lastClose": 2110.0
+      "lastDate": "2026-12-11",
+      "lastClose": 2010.0
     },
     {
       "symbol": "8299.TWO",
       "name": "群聯",
       "file": "data/8299.TWO.json",
-      "lastDate": "2026-12-10",
-      "lastClose": 1665.0
+      "lastDate": "2026-12-11",
+      "lastClose": 1540.0
     },
     {
       "symbol": "2317.TW",
       "name": "鴻海",
       "file": "data/2317.TW.json",
-      "lastDate": "2026-12-10",
-      "lastClose": 213.0
+      "lastDate": "2026-12-11",
+      "lastClose": 206.0
     },
     {
       "symbol": "1216.TW",
       "name": "統一",
       "file": "data/1216.TW.json",
-      "lastDate": "2026-12-10",
-      "lastClose": 78.7
+      "lastDate": "2026-12-11",
+      "lastClose": 78.4
     },
     {
       "symbol": "2891.TW",
       "name": "中信金",
       "file": "data/2891.TW.json",
-      "lastDate": "2026-12-10",
-      "lastClose": 60.3
+      "lastDate": "2026-12-11",
+      "lastClose": 57.0
     },
     {
       "symbol": "2881.TW",
       "name": "富邦金",
       "file": "data/2881.TW.json",
-      "lastDate": "2026-12-10",
-      "lastClose": 123.0
+      "lastDate": "2026-12-11",
+      "lastClose": 118.5
     },
     {
       "symbol": "2882.TW",
       "name": "國泰金",
       "file": "data/2882.TW.json",
-      "lastDate": "2026-12-10",
-      "lastClose": 95.6
+      "lastDate": "2026-12-11",
+      "lastClose": 93.1
     }
   ]
 }
