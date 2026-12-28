@@ -1,19 +1,19 @@
 {
-  "updatedAt": "2026-12-25 23:00:24 CST",
+  "updatedAt": "2026-12-29 02:02:35 CST",
   "symbols": [
     {
       "symbol": "0050.TW",
       "name": "元大台灣50",
       "file": "data/0050.TW.json",
-      "lastDate": "2026-12-24",
-      "lastClose": 89.25
+      "lastDate": "2026-12-28",
+      "lastClose": 88.85
     },
     {
       "symbol": "00631L.TW",
       "name": "元大台灣50正2",
       "file": "data/00631L.TW.json",
-      "lastDate": "2026-12-24",
-      "lastClose": 23.46
+      "lastDate": "2026-12-28",
+      "lastClose": 23.16
     },
     {
       "symbol": "^TWII",
